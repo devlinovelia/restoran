@@ -1,0 +1,192 @@
+.wrapper{
+    width: 990px;
+    margin:auto;
+    background-color: #fff3ac;
+    padding-bottom: 20px;
+}
+.container{
+    width: 990px;
+    position: relative;
+    height: 100px;
+    
+    text-align: center;
+}
+button{
+    padding: 10px 30px;
+    margin: 0px 10px;
+    border-radius: 30px;
+    background-color: #fec800;
+    border-color: #74522a;
+    color: #74522a;
+    font-size: 30px;
+    font-family: "Mochiy Pop P One", sans-serif;
+    border-width: thick;
+    
+}
+.button-menu{
+    width: 990px;
+    
+    height: 100px;
+    margin: 20px;
+    
+    border-color: #74522a;
+}
+h2{
+    color: #74522a;
+    padding: 10px 30px;
+    margin: 0px 10px;
+    text-align: center;
+    font-size: 50px;
+    font-family: "Yuji Syuku", serif;
+
+}
+.card1{
+    margin: 40px;
+    background: #ffd302;
+    display: flex;
+    box-sizing: border-box;
+    gap: 30px;
+    padding-left: 15px;
+    padding-bottom: 20px;
+    height: 350px;
+}
+.card1 h3{
+    margin-bottom: 20px;
+    padding-left: 80px;
+}
+.card2{
+    margin: 40px;
+    background: #ffd302;
+    display: flex;
+    box-sizing: border-box;
+    gap: 30px;
+    padding-left: 15px;
+    padding-bottom: 20px;
+    height: 350px;
+
+}
+.card2 h3{
+    margin-bottom: 20px;
+    padding-left: 80px;
+}
+.card3{
+    margin: 40px;
+    background: #ffd302;
+    display: flex;
+    box-sizing: border-box;
+    gap: 30px;
+    padding-left: 15px;
+    padding-bottom: 20px;
+    height: 350px;
+}
+h3{
+    font-size: 40px;
+    
+    font-family: "Yuji Syuku", serif;
+    color: #74522a;
+    white-space: nowrap;
+    align-items: center;
+}
+.ramen-text1{
+    box-sizing: border-box;
+    background-color: #fff3ac;
+    margin: 20px;
+    margin-left: 5px;
+    margin-bottom: 5px;
+    padding: 10px;
+}
+.ramen-text2{
+    box-sizing: border-box;
+    background-color: #fff3ac;
+    margin: 20px;
+    margin-left: 5px;
+    margin-bottom: 5px;
+    padding: 10px;
+}
+.ramen-text3{
+    box-sizing: border-box;
+    background-color: #fff3ac;
+    margin: 20px;
+    margin-left: 5px;
+    margin-bottom: 5px;
+    padding: 10px;
+}
+.footer{
+    width: 990px;
+    margin:auto;
+    text-align: center;
+    position: relative;
+    font-family: "Mochiy Pop P One", sans-serif;
+    color: #74522a;
+}
+.centered{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+}
+p{
+    text-shadow: 0 0 10px #fbf9f9;
+    font-size: 23px;
+    color: #74522a;
+    text-align: justify;
+    font-family: "Noto Serif JP", serif;
+}
+.footer h3{
+    text-shadow: 0 0 10px #fbf9f9;
+    margin-bottom: 5px;
+}
+.footer button{
+    width: 400px;
+    height: 90px;
+    
+}
+.small{
+    font-size: 16px;
+    font-family: "Noto Serif JP", serif;
+    margin-bottom: 40px;
+}
+.smalltext{
+    font-size: 16px;
+    font-family: "Noto Serif JP", serif;
+    margin-bottom:80px;
+}
+.smalltext1{
+    font-size: 16px;
+    font-family: "Noto Serif JP", serif;
+    margin-bottom:60px;
+}
+.small2{
+    font-size: 14px;
+    font-family: "Noto Serif JP", serif;
+    
+}
+.small3{
+    font-family: "Mochiy Pop P One", sans-serif;
+    text-align: center;
+}
+
+.ramen-img2{
+    position: relative;
+    top: -40px;
+    padding-right: 20px;
+}
+.ramen-img1{
+    position: relative;
+    top: -40px;
+    padding-right: 20px;
+}
+.ramen-img3{
+    position: relative;
+    top: -40px;
+    padding-right: 20px;
+}
+.ramen-img1 h3{
+    margin-bottom: 10px;
+}
+.ramen-img2 h3{
+    margin-bottom: 10px;
+}
+.ramen-img3 h3{
+    margin-bottom: 10px;
+}
